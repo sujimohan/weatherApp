@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Weather Application with AI integration</title>
+        <link rel="stylesheet" href="./weatherApp.css" />
+    </head>
+    <body>
+        <div class="container">
+            <div class="header">
+                <h1>Weather Application with AI integration</h1>
+                <form id="searchForm">
+                    <input type="text" id="search" placeholder="Search...." />
+                    <button type="submit">Search</button>
+                </form>
+            </div>
+            <div class="current-status">
+                <div class="location-time">
+                    <span id="city-name">London, UK</span>
+                    <span id="current-time">10:30 PM</span>
+                    <span id="time-symbol">🌙</span>
+                </div>
+                <div class="icon-condition">
+                    <img
+                        id="weather-icon"
+                        src=""
+                        alt="Weather Condition Icon" />
+                    <span id="condition-text">Clear Night</span>
+                </div>
+            </div>
+            <div class="flex">
+                <div class="weatherdetails">
+                    <span class="temp">--°C</span>
+
+                    <div class="metrics-grid">
+                        <div class="weather-card">
+                            <span class="card-title">Feels Like</span>
+                            <span class="feelslike card-value">--°C</span>
+                        </div>
+
+                        <div class="weather-card">
+                            <span class="card-title">Humidity</span>
+                            <span class="humidity card-value">--%</span>
+                        </div>
+
+                        <div class="weather-card">
+                            <span class="card-title">Wind Speed</span>
+                            <span class="wind-speed card-value">-- km/h</span>
+                        </div>
+
+                        <div class="weather-card">
+                            <span class="card-title">Pressure</span>
+                            <span class="pressure card-value">-- hPa</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="activitydetails">2</div>
+            </div>
+        </div>
+        <script src="./weatherApp.js" type="module"></script>
+    </body>
+</html>
